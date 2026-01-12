@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sky_blue">#87CEEB</color>
+    <color name="sky_blue_dark">#5F9EA0</color>
+    <color name="sunny_yellow">#FFD700</color>
+    <color name="sunny_yellow_dark">#FBC02D</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+</resources>
